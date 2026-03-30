@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Formulir Multi Bahasa</string>
+    <string name="bahasa">Bahasa</string>
+    <string name="pilihbahasa">Pilih Bahasa</string>
+    <string name="lokasi">Lokasi</string>
+    <string name="jalan">Jalan</string>
+    <string name="kodepos">Kode Pos</string>
+    <string name="negara">Negara</string>
+    <string-array name="daftarnegara">
+        <item>Indonesia</item>
+        <item>Singapore</item>
+        <item>Malaysia</item>
+        <item>Philipins</item>
+        <item>Australia</item>
+    </string-array>
+
+    <string-array name="Language_Options">
+        <item>English</item>
+        <item>Bahasa Indonesia</item>
+    </string-array>
+
+    <string name="pemakai">Pemakai</string>
+    <string name="nama">Nama</string>
+    <string name="telp">Telepon</string>
+    <string name="sandi">Sandi</string>
+    <string name="tglLahir">Tgl Lahir</string>
+    <string name="ulang">Ulang</string>
+    <string name="simpan">Simpan</string>
+</resources>

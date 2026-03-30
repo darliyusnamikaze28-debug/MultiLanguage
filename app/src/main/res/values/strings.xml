@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Multi Language</string>
+    <string name="bahasa">Language</string>
+    <string name="pilihbahasa">Chose Language</string>
+    <string name="lokasi">Location</string>
+    <string name="jalan">Street</string>
+    <string name="kodepos">Zip Code</string>
+    <string name="negara">Country</string>
+    <string-array name="daftarnegara">
+        <item>Indonesia</item>
+        <item>Singapore</item>
+        <item>Malaysia</item>
+        <item>Philipins</item>
+        <item>Australia</item>
+    </string-array>
+
+    <string-array name="Language_Options">
+        <item>English</item>
+        <item>Indonesia</item>
+    </string-array>
+
+    <string name="pemakai">User</string>
+    <string name="nama">Nama</string>
+    <string name="telp">Telephone</string>
+    <string name="sandi">Password</string>
+    <string name="tglLahir">Birth Date</string>
+    <string name="ulang">Reset</string>
+    <string name="simpan">Save</string>
+</resources>
